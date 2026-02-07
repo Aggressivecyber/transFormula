@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python:*)",
+      "Bash(pip install:*)",
+      "Bash(dir:*)",
+      "Bash(ls:*)",
+      "Bash(pandoc:*)",
+      "Bash(export:*)",
+      "Bash(cmd.exe:*)",
+      "Bash(timeout:*)"
+    ]
+  }
+}

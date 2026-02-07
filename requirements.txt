@@ -1,0 +1,17 @@
+# LaTeX 转 Word 转换器 - Python 依赖
+
+# 核心依赖（必需）
+python-docx>=0.8.11    # Word 文档操作库
+
+# 可选依赖
+# 如果需要更多高级功能，可以安装以下包：
+
+# pillow>=10.0.0       # 图像处理（如果需要在文档中插入图片）
+# markdown>=3.5.0      # Markdown 解析（如果需要更复杂的 Markdown 处理）
+# pypandoc>=1.12       # Pandoc 的 Python 包装器（可选，我们直接调用 pandoc 命令）
+
+# 系统依赖
+# ========
+# Pandoc (必需) - 需要单独安装
+# Windows: winget install --id JohnMacFarlane.Pandoc
+# 或访问: https://pandoc.org/installing.html
