@@ -11,4 +11,5 @@ build/
 *.log
 .DS_Store
 .vscode/
+.claude/
 .idea/

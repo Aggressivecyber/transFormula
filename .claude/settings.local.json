@@ -8,7 +8,9 @@
       "Bash(pandoc:*)",
       "Bash(export:*)",
       "Bash(cmd.exe:*)",
-      "Bash(timeout:*)"
+      "Bash(timeout:*)",
+      "mcp__plugin_claude-mem_mcp-search__search",
+      "mcp__plugin_claude-mem_mcp-search__save_memory"
     ]
   }
 }
